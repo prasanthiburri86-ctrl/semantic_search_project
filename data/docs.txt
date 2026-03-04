@@ -1,0 +1,5 @@
+Reset password using forgot password option
+Track order using order ID
+Refund will be processed in 5 days
+Update profile in settings page
+Cancel order before shipping
